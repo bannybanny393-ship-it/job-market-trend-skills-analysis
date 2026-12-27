@@ -1,0 +1,105 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Brand & Data Accent Colors */
+  --color-brand-blue: #1F4E79;
+  --color-accent-teal: #0D9488;
+  --color-accent-amber: #D97706;
+
+  /* Light Theme Tokens */
+  --color-light-primary: #1F4E79;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #D1E4FF;
+  --color-light-on-primary-container: #003257;
+  --color-light-secondary: #006A61;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #CCFBF1;
+  --color-light-on-secondary-container: #003732;
+  --color-light-tertiary: #92400E;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #FEF3C7;
+  --color-light-on-tertiary-container: #78350F;
+  --color-light-background: #F6F8FB;
+  --color-light-surface: #F6F8FB;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F1F4F9;
+  --color-light-surface-container: #E9EEF5;
+  --color-light-surface-container-high: #E1E7F0;
+  --color-light-surface-container-highest: #D8E0EB;
+  --color-light-on-surface: #0F172A;
+  --color-light-on-surface-variant: #475569;
+  --color-light-outline: #64748B;
+  --color-light-outline-variant: #CBD5E1;
+
+  /* Dark Theme Tokens */
+  --color-dark-primary: #93C5FD;
+  --color-dark-on-primary: #0B2545;
+  --color-dark-primary-container: #1F4E79;
+  --color-dark-on-primary-container: #DBEAFE;
+  --color-dark-secondary: #5EEAD4;
+  --color-dark-on-secondary: #042F2E;
+  --color-dark-secondary-container: #115E59;
+  --color-dark-on-secondary-container: #CCFBF1;
+  --color-dark-tertiary: #FCD34D;
+  --color-dark-on-tertiary: #451A03;
+  --color-dark-tertiary-container: #78350F;
+  --color-dark-on-tertiary-container: #FEF3C7;
+  --color-dark-background: #0F172A;
+  --color-dark-surface: #0F172A;
+  --color-dark-surface-container-lowest: #0B1120;
+  --color-dark-surface-container-low: #172033;
+  --color-dark-surface-container: #1E293B;
+  --color-dark-surface-container-high: #263449;
+  --color-dark-surface-container-highest: #334155;
+  --color-dark-on-surface: #F1F5F9;
+  --color-dark-on-surface-variant: #CBD5E1;
+  --color-dark-outline: #94A3B8;
+  --color-dark-outline-variant: #334155;
+
+  /* Typography */
+  --font-display: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-headline: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media print {
+  aside,
+  header,
+  nav,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+  main {
+    padding: 0 !important;
+  }
+}

@@ -1,0 +1,375 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkillScope — Job Market Trend Analysis</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="52efed257c298c99===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-blue': '#1F4E79',
+        'accent-teal': '#0D9488',
+        'accent-amber': '#D97706',
+        'light-primary': '#1F4E79',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D1E4FF',
+        'light-on-primary-container': '#003257',
+        'light-secondary': '#006A61',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#B3FFF3',
+        'light-on-secondary-container': '#003732',
+        'light-tertiary': '#904D00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEDE3',
+        'light-on-tertiary-container': '#4D2600',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F9FD',
+        'light-on-background': '#1A1C1F',
+        'light-surface': '#F9F9FD',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F3F7',
+        'light-surface-container': '#EDEDF2',
+        'light-surface-container-high': '#E8E8EC',
+        'light-surface-container-highest': '#E2E2E6',
+        'light-on-surface': '#1A1C1F',
+        'light-surface-variant': '#DEE3EC',
+        'light-on-surface-variant': '#42474F',
+        'light-outline': '#72777F',
+        'light-outline-variant': '#C2C7D0',
+        'dark-primary': '#A0CAFC',
+        'dark-on-primary': '#003257',
+        'dark-primary-container': '#1F4E79',
+        'dark-on-primary-container': '#D1E4FF',
+        'dark-secondary': '#6BD8CB',
+        'dark-on-secondary': '#003732',
+        'dark-secondary-container': '#005049',
+        'dark-on-secondary-container': '#B3FFF3',
+        'dark-tertiary': '#FFB77D',
+        'dark-on-tertiary': '#4D2600',
+        'dark-tertiary-container': '#6E3900',
+        'dark-on-tertiary-container': '#FFEDE3',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111316',
+        'dark-on-background': '#E2E2E6',
+        'dark-surface': '#111316',
+        'dark-surface-container-lowest': '#0C0E11',
+        'dark-surface-container-low': '#1A1C1F',
+        'dark-surface-container': '#1E2023',
+        'dark-surface-container-high': '#282A2D',
+        'dark-surface-container-highest': '#333538',
+        'dark-on-surface': '#E2E2E6',
+        'dark-surface-variant': '#42474F',
+        'dark-on-surface-variant': '#C2C7D0',
+        'dark-outline': '#8C9199',
+        'dark-outline-variant': '#42474F',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.35px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['16px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'title-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'tooltip-fade': '100ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'tooltip-fade': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'tooltip-fade': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface dark:bg-dark-surface dark:text-dark-on-surface font-body antialiased min-h-screen flex flex-col">
+
+  <!-- Top Navigation -->
+  <header class="w-full border-b border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low">
+    <div class="max-w-7xl mx-auto px-4 md:px-gutter-lg min-h-16 py-2 flex flex-wrap items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-9 h-9 rounded-DEFAULT bg-light-primary dark:bg-dark-primary flex items-center justify-center text-light-on-primary dark:text-dark-on-primary shrink-0">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">analytics</span>
+        </div>
+        <span class="font-headline text-headline-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-sm">SkillScope</span>
+        <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="ml-1 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-light-tertiary-container text-light-on-tertiary-container dark:bg-dark-tertiary-container dark:text-dark-on-tertiary-container font-label text-label-sm shrink-0">
+          <span class="material-symbols-outlined text-[14px]" aria-hidden="true">science</span>
+          <span data-design-text-token="label-sm">Sample data</span>
+        </span>
+      </div>
+
+      <nav class="hidden md:flex items-center gap-gutter-lg">
+        <a href="../overview/Overview.html" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change">Overview</a>
+        <a href="../skill-ranking/SkillRanking.html" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change">Skill Ranking</a>
+        <a href="../role-experience/RoleAndExperience.html" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change">Roles</a>
+        <a href="../data-method/DataAndMethod.html" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change">Data &amp; Method</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <button id="themeToggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle dark mode" class="inline-flex items-center justify-center w-9 h-9 rounded-DEFAULT bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant dark:bg-dark-surface-container dark:text-dark-on-surface-variant dark:border-dark-outline-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high transition-colors duration-state-change shrink-0">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dark_mode</span>
+        </button>
+        <a href="../overview/Overview.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-3 md:px-gutter-md py-gutter-sm rounded-DEFAULT bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change whitespace-nowrap shrink-0">
+          <span data-design-text-token="label-lg">Open Dashboard</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1">
+    <!-- Hero Section -->
+    <section class="max-w-7xl mx-auto px-gutter-lg pt-12 pb-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-light-primary-container text-light-on-primary-container dark:bg-dark-primary-container dark:text-dark-on-primary-container font-mono text-mono-sm">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">database</span>
+              <span data-design-text-token="mono-sm">Dataset: India Tech Jobs (Sample), Jan–Dec 2025, 1,240 postings</span>
+            </span>
+          </div>
+
+          <h1 class="font-display text-display-lg text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="display-lg">
+            SkillScope: Job Market Trend Analysis &amp; In-Demand Skills
+          </h1>
+
+          <p class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+            An open, login-free analytics workspace built for B.Tech students, job seekers, and educators to inspect which technical and analytical skills employers actually request across roles, experience levels, cities, and salary bands.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-gutter-md pt-2">
+            <a href="../overview/Overview.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded-DEFAULT bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+              <span data-design-text-token="label-lg">Explore Market Overview</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+            <a href="../data-method/DataAndMethod.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded-DEFAULT bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant dark:bg-dark-surface-container dark:text-dark-on-surface dark:border-dark-outline-variant font-label text-label-lg hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">View Data &amp; Method</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Summary Card -->
+        <div class="lg:col-span-5">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-lg">
+            <header class="flex items-center justify-between border-b border-light-outline-variant dark:border-dark-outline-variant pb-gutter-md">
+              <div>
+                <h2 class="font-headline text-headline-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-sm">Sample Snapshot</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">No account required · Instant access</p>
+              </div>
+              <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container dark:bg-dark-secondary-container dark:text-dark-on-secondary-container font-label text-label-sm">
+                <span data-design-text-token="label-sm">1,240 Postings</span>
+              </span>
+            </header>
+
+            <div class="grid grid-cols-2 gap-gutter-md">
+              <div class="p-gutter-md rounded-DEFAULT bg-light-surface-container-low dark:bg-dark-surface-container">
+                <p class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-md">Top Skill</p>
+                <p class="font-headline text-headline-md text-light-primary dark:text-dark-primary mt-1" data-design-text-token="headline-md">SQL (68.4%)</p>
+              </div>
+              <div class="p-gutter-md rounded-DEFAULT bg-light-surface-container-low dark:bg-dark-surface-container">
+                <p class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-md">Distinct Skills</p>
+                <p class="font-headline text-headline-md tabular-nums text-light-on-surface dark:text-dark-on-surface mt-1" data-design-text-token="headline-md">48 Tracked</p>
+              </div>
+              <div class="p-gutter-md rounded-DEFAULT bg-light-surface-container-low dark:bg-dark-surface-container">
+                <p class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-md">Tech Hubs</p>
+                <p class="font-headline text-headline-md tabular-nums text-light-on-surface dark:text-dark-on-surface mt-1" data-design-text-token="headline-md">14 Cities</p>
+              </div>
+              <div class="p-gutter-md rounded-DEFAULT bg-light-surface-container-low dark:bg-dark-surface-container">
+                <p class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-md">Salary Coverage</p>
+                <p class="font-headline text-headline-md tabular-nums text-light-secondary dark:text-dark-secondary mt-1" data-design-text-token="headline-md">62.4%</p>
+              </div>
+            </div>
+
+            <div class="flex items-center justify-between text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant pt-1">
+              <span>Built for B.Tech students, job seekers &amp; faculty</span>
+              <span class="font-mono text-mono-sm">v1.0 Sample</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 Analytical Modules Grid -->
+    <section class="max-w-7xl mx-auto px-gutter-lg py-gutter-lg">
+      <div class="mb-gutter-lg flex items-center justify-between">
+        <div>
+          <h2 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-md">Analytical Modules</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Jump directly into any view — all pages share unified location, role, and experience filters.</p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+        <!-- 1. Overview -->
+        <a href="../overview/Overview.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-lg shadow-sm hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change flex flex-col justify-between gap-gutter-md h-full">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="w-10 h-10 rounded-DEFAULT bg-light-primary-container text-light-on-primary-container dark:bg-dark-primary-container dark:text-dark-on-primary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+              </span>
+              <span class="material-symbols-outlined text-light-on-surface-variant dark:text-dark-on-surface-variant text-[20px]" aria-hidden="true">arrow_forward</span>
+            </div>
+            <h3 class="font-headline text-headline-sm text-light-on-surface dark:text-dark-on-surface mt-2" data-design-text-token="headline-sm">1. Overview</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">5 core KPIs, monthly posting trends, experience-level breakdown, and Top 5 skills.</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary dark:text-dark-primary" data-design-text-token="label-md">Open Overview →</span>
+        </a>
+
+        <!-- 2. Skill Ranking -->
+        <a href="../skill-ranking/SkillRanking.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-lg shadow-sm hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change flex flex-col justify-between gap-gutter-md h-full">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="w-10 h-10 rounded-DEFAULT bg-light-secondary-container text-light-on-secondary-container dark:bg-dark-secondary-container dark:text-dark-on-secondary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">bar_chart</span>
+              </span>
+              <span class="material-symbols-outlined text-light-on-surface-variant dark:text-dark-on-surface-variant text-[20px]" aria-hidden="true">arrow_forward</span>
+            </div>
+            <h3 class="font-headline text-headline-sm text-light-on-surface dark:text-dark-on-surface mt-2" data-design-text-token="headline-sm">2. Skill Ranking</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Top 15 skills by posting share, category filters, role breakdown panel, and co-occurrence pairs.</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary dark:text-dark-primary" data-design-text-token="label-md">Open Skill Ranking →</span>
+        </a>
+
+        <!-- 3. Role and Experience -->
+        <a href="../role-experience/RoleAndExperience.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-lg shadow-sm hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change flex flex-col justify-between gap-gutter-md h-full">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="w-10 h-10 rounded-DEFAULT bg-light-primary-container text-light-on-primary-container dark:bg-dark-primary-container dark:text-dark-on-primary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">work_history</span>
+              </span>
+              <span class="material-symbols-outlined text-light-on-surface-variant dark:text-dark-on-surface-variant text-[20px]" aria-hidden="true">arrow_forward</span>
+            </div>
+            <h3 class="font-headline text-headline-sm text-light-on-surface dark:text-dark-on-surface mt-2" data-design-text-token="headline-sm">3. Role &amp; Experience</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Role × Experience matrix, stacked skill shares, and &#34;What to learn first&#34; student roadmap.</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary dark:text-dark-primary" data-design-text-token="label-md">Open Role &amp; Experience →</span>
+        </a>
+
+        <!-- 4. Location -->
+        <a href="../location/Location.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-lg shadow-sm hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change flex flex-col justify-between gap-gutter-md h-full">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="w-10 h-10 rounded-DEFAULT bg-light-secondary-container text-light-on-secondary-container dark:bg-dark-secondary-container dark:text-dark-on-secondary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">location_on</span>
+              </span>
+              <span class="material-symbols-outlined text-light-on-surface-variant dark:text-dark-on-surface-variant text-[20px]" aria-hidden="true">arrow_forward</span>
+            </div>
+            <h3 class="font-headline text-headline-sm text-light-on-surface dark:text-dark-on-surface mt-2" data-design-text-token="headline-sm">4. Location</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">City and state posting distribution, skill-filtered regional demand, and top location table.</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary dark:text-dark-primary" data-design-text-token="label-md">Open Location →</span>
+        </a>
+
+        <!-- 5. Salary -->
+        <a href="../salary/Salary.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-lg shadow-sm hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change flex flex-col justify-between gap-gutter-md h-full">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="w-10 h-10 rounded-DEFAULT bg-light-tertiary-container text-light-on-tertiary-container dark:bg-dark-tertiary-container dark:text-dark-on-tertiary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">payments</span>
+              </span>
+              <span class="material-symbols-outlined text-light-on-surface-variant dark:text-dark-on-surface-variant text-[20px]" aria-hidden="true">arrow_forward</span>
+            </div>
+            <h3 class="font-headline text-headline-sm text-light-on-surface dark:text-dark-on-surface mt-2" data-design-text-token="headline-sm">5. Salary</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Average salary midpoint by role, coverage percentage, and low-sample-size indicators (&lt; 30).</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary dark:text-dark-primary" data-design-text-token="label-md">Open Salary →</span>
+        </a>
+
+        <!-- 6. Data and Method -->
+        <a href="../data-method/DataAndMethod.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-lg shadow-sm hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change flex flex-col justify-between gap-gutter-md h-full">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="w-10 h-10 rounded-DEFAULT bg-light-primary-container text-light-on-primary-container dark:bg-dark-primary-container dark:text-dark-on-primary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">account_tree</span>
+              </span>
+              <span class="material-symbols-outlined text-light-on-surface-variant dark:text-dark-on-surface-variant text-[20px]" aria-hidden="true">arrow_forward</span>
+            </div>
+            <h3 class="font-headline text-headline-sm text-light-on-surface dark:text-dark-on-surface mt-2" data-design-text-token="headline-sm">6. Data &amp; Method</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">End-to-end pipeline from raw postings to Power BI, plus dataset limitations and ethics notes.</p>
+          </div>
+          <span class="font-label text-label-md text-light-primary dark:text-dark-primary" data-design-text-token="label-md">Open Data &amp; Method →</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="w-full border-t border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low mt-8">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+      <div class="flex flex-wrap items-center gap-gutter-md">
+        <span>Data source: India Tech Jobs (Sample)</span>
+        <span>·</span>
+        <span>Period: Jan 2025 – Dec 2025</span>
+        <span>·</span>
+        <span class="tabular-nums">Postings: 1,240</span>
+      </div>
+      <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-light-tertiary-container text-light-on-tertiary-container dark:bg-dark-tertiary-container dark:text-dark-on-tertiary-container font-label text-label-sm">Sample data — indicative only</span>
+    </div>
+  </footer>
+
+  <script>
+    const themeToggle = document.getElementById('themeToggle');
+    if (themeToggle) {
+      themeToggle.addEventListener('click', () => {
+        document.documentElement.classList.toggle('dark');
+      });
+    }
+  </script>
+
+
+</body></html>

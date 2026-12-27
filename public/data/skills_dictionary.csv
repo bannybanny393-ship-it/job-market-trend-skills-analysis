@@ -1,0 +1,14 @@
+skill_id,skill_name,category,aliases
+1,SQL,Database,SQL|T-SQL
+2,Python,Programming,Python
+3,Excel,Spreadsheet,Excel|MS Excel|Microsoft Excel
+4,Power BI,BI Tool,Power BI|PowerBI|Microsoft Power BI
+5,Tableau,BI Tool,Tableau
+6,Machine Learning,Analytics,machine learning|ML
+7,Statistics,Analytics,statistics|statistical analysis
+8,R,Programming,R programming
+9,Spark,Big Data,Apache Spark|Spark|PySpark
+10,AWS,Cloud,AWS|Amazon Web Services
+11,Azure,Cloud,Azure|Microsoft Azure
+12,Communication,Soft Skill,communication skills|stakeholder communication
+13,Data Visualization,Analytics,data visualization|dashboarding

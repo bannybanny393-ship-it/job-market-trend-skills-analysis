@@ -1,0 +1,366 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data and Method — SkillScope</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="52efed257c298c99===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-blue': '#1F4E79',
+        'accent-teal': '#0D9488',
+        'accent-amber': '#D97706',
+        'light-primary': '#1F4E79',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D1E4FF',
+        'light-on-primary-container': '#003257',
+        'light-secondary': '#006A61',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#B3FFF3',
+        'light-on-secondary-container': '#003732',
+        'light-tertiary': '#904D00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEDE3',
+        'light-on-tertiary-container': '#4D2600',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F9FD',
+        'light-on-background': '#1A1C1F',
+        'light-surface': '#F9F9FD',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F3F7',
+        'light-surface-container': '#EDEDF2',
+        'light-surface-container-high': '#E8E8EC',
+        'light-surface-container-highest': '#E2E2E6',
+        'light-on-surface': '#1A1C1F',
+        'light-surface-variant': '#DEE3EC',
+        'light-on-surface-variant': '#42474F',
+        'light-outline': '#72777F',
+        'light-outline-variant': '#C2C7D0',
+        'dark-primary': '#A0CAFC',
+        'dark-on-primary': '#003257',
+        'dark-primary-container': '#1F4E79',
+        'dark-on-primary-container': '#D1E4FF',
+        'dark-secondary': '#6BD8CB',
+        'dark-on-secondary': '#003732',
+        'dark-secondary-container': '#005049',
+        'dark-on-secondary-container': '#B3FFF3',
+        'dark-tertiary': '#FFB77D',
+        'dark-on-tertiary': '#4D2600',
+        'dark-tertiary-container': '#6E3900',
+        'dark-on-tertiary-container': '#FFEDE3',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111316',
+        'dark-on-background': '#E2E2E6',
+        'dark-surface': '#111316',
+        'dark-surface-container-lowest': '#0C0E11',
+        'dark-surface-container-low': '#1A1C1F',
+        'dark-surface-container': '#1E2023',
+        'dark-surface-container-high': '#282A2D',
+        'dark-surface-container-highest': '#333538',
+        'dark-on-surface': '#E2E2E6',
+        'dark-surface-variant': '#42474F',
+        'dark-on-surface-variant': '#C2C7D0',
+        'dark-outline': '#8C9199',
+        'dark-outline-variant': '#42474F',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.35px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['16px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'title-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'tooltip-fade': '100ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'tooltip-fade': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'tooltip-fade': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface dark:bg-dark-surface dark:text-dark-on-surface font-body antialiased min-h-screen flex">
+
+  <!-- Left Sidebar Navigation -->
+  <aside class="w-60 shrink-0 min-h-screen bg-light-surface-container-lowest dark:bg-dark-surface-container-low border-r border-light-outline-variant dark:border-dark-outline-variant flex flex-col justify-between p-gutter-md">
+    <div class="flex flex-col gap-gutter-lg">
+      <a href="../landing/Landing.html" class="flex items-center gap-gutter-sm px-2 py-1">
+        <div class="w-8 h-8 rounded-DEFAULT bg-light-primary dark:bg-dark-primary flex items-center justify-center text-light-on-primary dark:text-dark-on-primary">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">analytics</span>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-headline text-headline-sm text-light-on-surface dark:text-dark-on-surface">SkillScope</span>
+          <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Market Analytics</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary" class="flex flex-col gap-1">
+        <a href="../overview/Overview.html" class="flex items-center gap-3 px-3 py-2.5 rounded-DEFAULT text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+          <span>Overview</span>
+        </a>
+        <a href="../skill-ranking/SkillRanking.html" class="flex items-center gap-3 px-3 py-2.5 rounded-DEFAULT text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">bar_chart</span>
+          <span>Skill Ranking</span>
+        </a>
+        <a href="../role-experience/RoleAndExperience.html" class="flex items-center gap-3 px-3 py-2.5 rounded-DEFAULT text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">work_history</span>
+          <span>Role &amp; Experience</span>
+        </a>
+        <a href="../location/Location.html" class="flex items-center gap-3 px-3 py-2.5 rounded-DEFAULT text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">location_on</span>
+          <span>Location</span>
+        </a>
+        <a href="../salary/Salary.html" class="flex items-center gap-3 px-3 py-2.5 rounded-DEFAULT text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">payments</span>
+          <span>Salary</span>
+        </a>
+        <a href="../data-method/DataAndMethod.html" aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded-DEFAULT bg-light-primary-container text-light-on-primary-container dark:bg-dark-primary-container dark:text-dark-on-primary-container font-label text-label-lg">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">account_tree</span>
+          <span>Data &amp; Method</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="p-3 rounded-md bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant">
+      <p class="font-label text-label-sm text-light-on-surface dark:text-dark-on-surface">Academic &amp; Career Aid</p>
+      <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1">Figures reflect sample postings for curriculum &amp; job-prep exploration.</p>
+    </div>
+  </aside>
+
+  <!-- Main Workspace -->
+  <div class="flex-1 flex flex-col min-w-0">
+
+    <!-- Top Utility Bar -->
+    <header class="min-h-16 py-2 bg-light-surface-container-lowest dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant px-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+      <div class="relative w-full md:w-80">
+        <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant dark:text-dark-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2" aria-hidden="true">search</span>
+        <input type="search" aria-label="Search skills, roles, or cities" placeholder="Search skills, roles, or cities..." class="w-full pl-9 pr-3 py-1.5 rounded-DEFAULT bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-body-md text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant focus:outline-none focus:ring-2 focus:ring-light-primary">
+      </div>
+
+      <div class="flex flex-wrap items-center gap-gutter-sm min-w-0 max-w-full">
+        <span role="status" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-light-tertiary-container text-light-on-tertiary-container dark:bg-dark-tertiary-container dark:text-dark-on-tertiary-container font-label text-label-sm">
+          <span class="material-symbols-outlined text-[14px]" aria-hidden="true">science</span>
+          <span>Sample data</span>
+        </span>
+        <span role="status" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-light-primary-container text-light-on-primary-container dark:bg-dark-primary-container dark:text-dark-on-primary-container font-mono text-mono-sm min-w-0 max-w-full overflow-hidden">
+          <span class="material-symbols-outlined text-[14px] shrink-0" aria-hidden="true">database</span>
+          <span class="truncate">Dataset: India Tech Jobs (Sample), Jan–Dec 2025, 1,240 postings</span>
+        </span>
+        <button id="themeToggle" type="button" aria-label="Toggle dark mode" class="inline-flex items-center justify-center w-9 h-9 rounded-DEFAULT bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant dark:bg-dark-surface-container dark:text-dark-on-surface-variant dark:border-dark-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change shrink-0">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dark_mode</span>
+        </button>
+        <div class="w-9 h-9 rounded-full bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary flex items-center justify-center font-label text-label-md shrink-0" title="Ananya Rao · B.Tech CSE">AR</div>
+      </div>
+    </header>
+
+    <!-- Global Filter Slicer Bar -->
+    <section aria-label="Global Filters" class="bg-light-surface-container-lowest dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant px-gutter-lg py-3 flex flex-wrap items-center justify-between gap-gutter-md">
+      <div class="flex flex-wrap items-center gap-gutter-md">
+        <label class="flex items-center gap-2">
+          <span class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Location</span>
+          <select class="rounded-DEFAULT border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container text-body-sm py-1.5 pl-3 pr-8">
+            <option>All Locations (14)</option>
+          </select>
+        </label>
+        <label class="flex items-center gap-2">
+          <span class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Role</span>
+          <select class="rounded-DEFAULT border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container text-body-sm py-1.5 pl-3 pr-8">
+            <option>All Roles (8)</option>
+          </select>
+        </label>
+        <div class="flex items-center gap-1.5" role="group" aria-label="Experience Level">
+          <span class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant mr-1">Experience</span>
+          <button type="button" aria-pressed="true" class="px-3 py-1 rounded-full bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-md">Entry</button>
+          <button type="button" aria-pressed="true" class="px-3 py-1 rounded-full bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-md">Mid</button>
+          <button type="button" aria-pressed="true" class="px-3 py-1 rounded-full bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-md">Senior</button>
+        </div>
+        <label class="flex items-center gap-2">
+          <span class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Date</span>
+          <select class="rounded-DEFAULT border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container text-body-sm py-1.5 pl-3 pr-8">
+            <option>Jan – Dec 2025</option>
+          </select>
+        </label>
+      </div>
+      <button type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-DEFAULT bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant dark:bg-dark-surface-container dark:text-dark-on-surface dark:border-dark-outline-variant font-label text-label-md hover:bg-light-surface-container-low">
+        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">restart_alt</span>
+        <span>Reset filters</span>
+      </button>
+    </section>
+
+    <!-- Page Content -->
+    <main class="flex-1 p-gutter-lg flex flex-col gap-gutter-lg">
+
+      <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+        <div>
+          <h1 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface">Data &amp; Methodology</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">How SkillScope collects, cleans, validates, and visualizes job posting data.</p>
+        </div>
+        <button id="exportBtn" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-DEFAULT bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-lg hover:opacity-90">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">download</span>
+          <span>Export as PDF/PNG</span>
+        </button>
+      </div>
+
+      <!-- Pipeline Diagram -->
+      <section class="bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+        <header>
+          <h2 class="font-headline text-headline-sm text-light-on-surface dark:text-dark-on-surface">ETL &amp; Analytics Pipeline</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Six-stage workflow from raw job postings to interactive BI dashboards.</p>
+        </header>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-3 items-stretch">
+          <div class="p-4 rounded-DEFAULT bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-1.5">
+            <span class="material-symbols-outlined text-[22px] text-light-primary dark:text-dark-primary" aria-hidden="true">cloud_download</span>
+            <h3 class="font-label text-label-lg">1. Data Source</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Public job board CSV/JSON snapshots</p>
+          </div>
+          <div class="p-4 rounded-DEFAULT bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-1.5">
+            <span class="material-symbols-outlined text-[22px] text-light-primary dark:text-dark-primary" aria-hidden="true">cleaning_services</span>
+            <h3 class="font-label text-label-lg">2. Python Cleaning</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Deduplication, city normalization &amp; dates</p>
+          </div>
+          <div class="p-4 rounded-DEFAULT bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-1.5">
+            <span class="material-symbols-outlined text-[22px] text-light-secondary dark:text-dark-secondary" aria-hidden="true">psychology</span>
+            <h3 class="font-label text-label-lg">3. Skill Extraction</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Taxonomy matching &amp; alias mapping</p>
+          </div>
+          <div class="p-4 rounded-DEFAULT bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-1.5">
+            <span class="material-symbols-outlined text-[22px] text-light-primary dark:text-dark-primary" aria-hidden="true">database</span>
+            <h3 class="font-label text-label-lg">4. SQL Database</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Normalized star schema (PostgreSQL)</p>
+          </div>
+          <div class="p-4 rounded-DEFAULT bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-1.5">
+            <span class="material-symbols-outlined text-[22px] text-light-secondary dark:text-dark-secondary" aria-hidden="true">fact_check</span>
+            <h3 class="font-label text-label-lg">5. Excel Validation</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Pivot audit &amp; outlier checks</p>
+          </div>
+          <div class="p-4 rounded-DEFAULT bg-light-primary-container text-light-on-primary-container dark:bg-dark-primary-container dark:text-dark-on-primary-container border border-light-primary dark:border-dark-primary flex flex-col gap-1.5">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">insights</span>
+            <h3 class="font-label text-label-lg">6. Power BI</h3>
+            <p class="font-body text-body-sm opacity-90">Interactive slicers &amp; SkillScope views</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3 Cards: Data source, Limitations, Ethics notes -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg items-stretch">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-3 h-full">
+          <header class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-[22px] text-light-primary dark:text-dark-primary" aria-hidden="true">dataset</span>
+            <h2 class="font-headline text-headline-sm">Data Source</h2>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+            This prototype uses a curated <strong>Sample Dataset</strong> (1,240 postings across 8 tech/data roles and 14 Indian cities from Jan–Dec 2025) structured to mirror real-world employer descriptions.
+          </p>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-3 h-full">
+          <header class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-[22px] text-accent-amber" aria-hidden="true">info</span>
+            <h2 class="font-headline text-headline-sm">Limitations</h2>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+            Job postings reflect advertised demand, not total hiring volume. Salary coverage is 62.4%; segments with fewer than 30 postings are flagged as indicative only. Results are not final.
+          </p>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-3 h-full">
+          <header class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-[22px] text-light-secondary dark:text-dark-secondary" aria-hidden="true">verified_user</span>
+            <h2 class="font-headline text-headline-sm">Ethics Notes</h2>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+            No personal or applicant data is collected. Company names and recruiter contacts are stripped during Python cleaning so educators and students can explore aggregated trends safely.
+          </p>
+        </article>
+      </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="w-full border-t border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+      <div class="flex flex-wrap items-center gap-gutter-md">
+        <span>Data source: India Tech Jobs (Sample)</span>
+        <span>·</span>
+        <span>Period: Jan 2025 – Dec 2025</span>
+        <span>·</span>
+        <span class="tabular-nums">Postings: 1,240</span>
+      </div>
+      <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-light-tertiary-container text-light-on-tertiary-container dark:bg-dark-tertiary-container dark:text-dark-on-tertiary-container font-label text-label-sm">Sample data — indicative only</span>
+    </footer>
+  </div>
+
+  <div id="toast" class="fixed bottom-6 right-6 z-50 hidden px-4 py-2.5 rounded-DEFAULT bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-md shadow-md"></div>
+
+  <script>
+    document.getElementById('themeToggle').addEventListener('click', () => document.documentElement.classList.toggle('dark'));
+    document.getElementById('exportBtn').addEventListener('click', () => {
+      const toast = document.getElementById('toast');
+      toast.textContent = 'Exporting Data & Method as PDF/PNG...';
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 2600);
+    });
+  </script>
+
+
+</body></html>

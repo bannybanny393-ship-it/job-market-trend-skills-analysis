@@ -1,0 +1,501 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skill Ranking — SkillScope</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="52efed257c298c99===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-blue': '#1F4E79',
+        'accent-teal': '#0D9488',
+        'accent-amber': '#D97706',
+        'light-primary': '#1F4E79',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D1E4FF',
+        'light-on-primary-container': '#003257',
+        'light-secondary': '#006A61',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#B3FFF3',
+        'light-on-secondary-container': '#003732',
+        'light-tertiary': '#904D00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEDE3',
+        'light-on-tertiary-container': '#4D2600',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F9FD',
+        'light-on-background': '#1A1C1F',
+        'light-surface': '#F9F9FD',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F3F7',
+        'light-surface-container': '#EDEDF2',
+        'light-surface-container-high': '#E8E8EC',
+        'light-surface-container-highest': '#E2E2E6',
+        'light-on-surface': '#1A1C1F',
+        'light-surface-variant': '#DEE3EC',
+        'light-on-surface-variant': '#42474F',
+        'light-outline': '#72777F',
+        'light-outline-variant': '#C2C7D0',
+        'dark-primary': '#A0CAFC',
+        'dark-on-primary': '#003257',
+        'dark-primary-container': '#1F4E79',
+        'dark-on-primary-container': '#D1E4FF',
+        'dark-secondary': '#6BD8CB',
+        'dark-on-secondary': '#003732',
+        'dark-secondary-container': '#005049',
+        'dark-on-secondary-container': '#B3FFF3',
+        'dark-tertiary': '#FFB77D',
+        'dark-on-tertiary': '#4D2600',
+        'dark-tertiary-container': '#6E3900',
+        'dark-on-tertiary-container': '#FFEDE3',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111316',
+        'dark-on-background': '#E2E2E6',
+        'dark-surface': '#111316',
+        'dark-surface-container-lowest': '#0C0E11',
+        'dark-surface-container-low': '#1A1C1F',
+        'dark-surface-container': '#1E2023',
+        'dark-surface-container-high': '#282A2D',
+        'dark-surface-container-highest': '#333538',
+        'dark-on-surface': '#E2E2E6',
+        'dark-surface-variant': '#42474F',
+        'dark-on-surface-variant': '#C2C7D0',
+        'dark-outline': '#8C9199',
+        'dark-outline-variant': '#42474F',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.35px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['16px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'title-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'tooltip-fade': '100ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'tooltip-fade': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'tooltip-fade': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface dark:bg-dark-surface dark:text-dark-on-surface font-body antialiased min-h-screen flex">
+
+  <!-- Left Sidebar Navigation -->
+  <aside class="w-60 shrink-0 min-h-screen bg-light-surface-container-lowest dark:bg-dark-surface-container-low border-r border-light-outline-variant dark:border-dark-outline-variant flex flex-col justify-between p-gutter-md">
+    <div class="flex flex-col gap-gutter-lg">
+      <a href="../landing/Landing.html" class="flex items-center gap-gutter-sm px-2 py-1">
+        <div class="w-8 h-8 rounded-DEFAULT bg-light-primary dark:bg-dark-primary flex items-center justify-center text-light-on-primary dark:text-dark-on-primary">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">analytics</span>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-headline text-headline-sm text-light-on-surface dark:text-dark-on-surface">SkillScope</span>
+          <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Market Analytics</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary" class="flex flex-col gap-1">
+        <a href="../overview/Overview.html" class="flex items-center gap-3 px-3 py-2.5 rounded-DEFAULT text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+          <span>Overview</span>
+        </a>
+        <a href="../skill-ranking/SkillRanking.html" aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded-DEFAULT bg-light-primary-container text-light-on-primary-container dark:bg-dark-primary-container dark:text-dark-on-primary-container font-label text-label-lg">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">bar_chart</span>
+          <span>Skill Ranking</span>
+        </a>
+        <a href="../role-experience/RoleAndExperience.html" class="flex items-center gap-3 px-3 py-2.5 rounded-DEFAULT text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">work_history</span>
+          <span>Role &amp; Experience</span>
+        </a>
+        <a href="../location/Location.html" class="flex items-center gap-3 px-3 py-2.5 rounded-DEFAULT text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">location_on</span>
+          <span>Location</span>
+        </a>
+        <a href="../salary/Salary.html" class="flex items-center gap-3 px-3 py-2.5 rounded-DEFAULT text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">payments</span>
+          <span>Salary</span>
+        </a>
+        <a href="../data-method/DataAndMethod.html" class="flex items-center gap-3 px-3 py-2.5 rounded-DEFAULT text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">account_tree</span>
+          <span>Data &amp; Method</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="p-3 rounded-md bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant">
+      <p class="font-label text-label-sm text-light-on-surface dark:text-dark-on-surface">Academic &amp; Career Aid</p>
+      <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1">Figures reflect sample postings for curriculum &amp; job-prep exploration.</p>
+    </div>
+  </aside>
+
+  <!-- Main Workspace -->
+  <div class="flex-1 flex flex-col min-w-0">
+
+    <!-- Top Utility Bar -->
+    <header class="min-h-16 py-2 bg-light-surface-container-lowest dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant px-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+      <div class="relative w-full md:w-80">
+        <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant dark:text-dark-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2" aria-hidden="true">search</span>
+        <input type="search" aria-label="Search skills, roles, or cities" placeholder="Search skills, roles, or cities..." class="w-full pl-9 pr-3 py-1.5 rounded-DEFAULT bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-body-md text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant focus:outline-none focus:ring-2 focus:ring-light-primary">
+      </div>
+
+      <div class="flex flex-wrap items-center gap-gutter-sm min-w-0 max-w-full">
+        <span role="status" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-light-tertiary-container text-light-on-tertiary-container dark:bg-dark-tertiary-container dark:text-dark-on-tertiary-container font-label text-label-sm">
+          <span class="material-symbols-outlined text-[14px]" aria-hidden="true">science</span>
+          <span>Sample data</span>
+        </span>
+        <span role="status" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-light-primary-container text-light-on-primary-container dark:bg-dark-primary-container dark:text-dark-on-primary-container font-mono text-mono-sm min-w-0 max-w-full overflow-hidden">
+          <span class="material-symbols-outlined text-[14px] shrink-0" aria-hidden="true">database</span>
+          <span class="truncate">Dataset: India Tech Jobs (Sample), Jan–Dec 2025, 1,240 postings</span>
+        </span>
+        <button id="themeToggle" type="button" aria-label="Toggle dark mode" class="inline-flex items-center justify-center w-9 h-9 rounded-DEFAULT bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant dark:bg-dark-surface-container dark:text-dark-on-surface-variant dark:border-dark-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change shrink-0">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dark_mode</span>
+        </button>
+        <div class="w-9 h-9 rounded-full bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary flex items-center justify-center font-label text-label-md shrink-0" title="Ananya Rao · B.Tech CSE">AR</div>
+      </div>
+    </header>
+
+    <!-- Global Filter Slicer Bar -->
+    <section aria-label="Global Filters" class="bg-light-surface-container-lowest dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant px-gutter-lg py-3 flex flex-wrap items-center justify-between gap-gutter-md">
+      <div class="flex flex-wrap items-center gap-gutter-md">
+        <label class="flex items-center gap-2">
+          <span class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Location</span>
+          <select class="rounded-DEFAULT border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container text-body-sm py-1.5 pl-3 pr-8">
+            <option>All Locations (14)</option>
+            <option>Bengaluru, KA</option>
+            <option>Hyderabad, TS</option>
+            <option>Pune, MH</option>
+          </select>
+        </label>
+        <label class="flex items-center gap-2">
+          <span class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Role</span>
+          <select class="rounded-DEFAULT border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container text-body-sm py-1.5 pl-3 pr-8">
+            <option>All Roles (8)</option>
+            <option>Data Analyst</option>
+            <option>Software Developer</option>
+            <option>Data Engineer</option>
+          </select>
+        </label>
+        <div class="flex items-center gap-1.5" role="group" aria-label="Experience Level">
+          <span class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant mr-1">Experience</span>
+          <button type="button" aria-pressed="true" class="px-3 py-1 rounded-full bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-md">Entry</button>
+          <button type="button" aria-pressed="true" class="px-3 py-1 rounded-full bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-md">Mid</button>
+          <button type="button" aria-pressed="true" class="px-3 py-1 rounded-full bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-md">Senior</button>
+        </div>
+        <label class="flex items-center gap-2">
+          <span class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Date</span>
+          <select class="rounded-DEFAULT border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container text-body-sm py-1.5 pl-3 pr-8">
+            <option>Jan – Dec 2025</option>
+            <option>Oct – Dec 2025</option>
+          </select>
+        </label>
+      </div>
+      <button type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-DEFAULT bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant dark:bg-dark-surface-container dark:text-dark-on-surface dark:border-dark-outline-variant font-label text-label-md hover:bg-light-surface-container-low">
+        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">restart_alt</span>
+        <span>Reset filters</span>
+      </button>
+    </section>
+
+    <!-- Page Content -->
+    <main class="flex-1 p-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Page Header + Export -->
+      <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+        <div>
+          <h1 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-lg">Skill Ranking &amp; Co-Occurrence</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Top 15 skills by share of postings (%). Select any bar to inspect role breakdown and trend.</p>
+        </div>
+        <button id="exportBtn" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-DEFAULT bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-lg hover:opacity-90">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">download</span>
+          <span>Export as PDF/PNG</span>
+        </button>
+      </div>
+
+      <!-- Skill Category Filter Chips -->
+      <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Skill categories">
+        <span class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant mr-1">Category:</span>
+        <button type="button" data-cat="All" class="cat-chip px-3.5 py-1.5 rounded-full bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-md">All</button>
+        <button type="button" data-cat="Programming" class="cat-chip px-3.5 py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant dark:bg-dark-surface-container dark:text-dark-on-surface-variant dark:border-dark-outline-variant font-label text-label-md">Programming</button>
+        <button type="button" data-cat="Database" class="cat-chip px-3.5 py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant dark:bg-dark-surface-container dark:text-dark-on-surface-variant dark:border-dark-outline-variant font-label text-label-md">Database</button>
+        <button type="button" data-cat="BI Tool" class="cat-chip px-3.5 py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant dark:bg-dark-surface-container dark:text-dark-on-surface-variant dark:border-dark-outline-variant font-label text-label-md">BI Tool</button>
+        <button type="button" data-cat="Spreadsheet" class="cat-chip px-3.5 py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant dark:bg-dark-surface-container dark:text-dark-on-surface-variant dark:border-dark-outline-variant font-label text-label-md">Spreadsheet</button>
+        <button type="button" data-cat="Cloud" class="cat-chip px-3.5 py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant dark:bg-dark-surface-container dark:text-dark-on-surface-variant dark:border-dark-outline-variant font-label text-label-md">Cloud</button>
+        <button type="button" data-cat="Soft Skills" class="cat-chip px-3.5 py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant dark:bg-dark-surface-container dark:text-dark-on-surface-variant dark:border-dark-outline-variant font-label text-label-md">Soft Skills</button>
+      </div>
+
+      <!-- Main Grid: Top 15 Horizontal Bar Chart + Side Panel -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+        <!-- Top 15 Horizontal Bar Chart -->
+        <article class="lg:col-span-8 bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between">
+            <div>
+              <h2 class="font-headline text-headline-sm text-light-on-surface dark:text-dark-on-surface">Top 15 Skills by Share of Postings (%)</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">X-axis: % of job postings · Y-axis: Skill name · Click a bar to inspect</p>
+            </div>
+            <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              <span class="w-2.5 h-2.5 rounded-sm bg-brand-blue"></span>
+              Share of Postings (%)
+            </span>
+          </header>
+
+          <div id="skillBars" class="flex flex-col gap-2.5">
+            <!-- Bars rendered by JS for clean interactivity -->
+          </div>
+          <div class="flex justify-between pl-28 pr-12 pt-2 border-t border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">
+            <span>0%</span><span>20%</span><span>40%</span><span>60%</span><span>80%</span>
+          </div>
+          <p class="text-center font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Share of Postings (%)</p>
+        </article>
+
+        <!-- Side Panel: Selected Skill Detail -->
+        <aside class="lg:col-span-4 bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-lg">
+          <header class="flex items-start justify-between border-b border-light-outline-variant dark:border-dark-outline-variant pb-gutter-md">
+            <div>
+              <span class="font-label text-label-sm text-light-secondary dark:text-dark-secondary uppercase tracking-wide">Selected Skill</span>
+              <h2 id="panelSkillName" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface mt-0.5">SQL</h2>
+              <p id="panelSkillMeta" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Database · 68.4% of postings (848)</p>
+            </div>
+            <span class="px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container dark:bg-dark-secondary-container dark:text-dark-on-secondary-container font-label text-label-sm tabular-nums">+5.2% YoY</span>
+          </header>
+
+          <!-- Sparkline -->
+          <div class="flex flex-col gap-2">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">12-Month Demand Trend</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Jan – Dec 2025</span>
+            </div>
+            <svg viewBox="0 0 280 72" class="w-full h-18 bg-light-surface-container-low dark:bg-dark-surface-container rounded-DEFAULT p-2" role="img" aria-label="12-month trend sparkline">
+              <polyline id="panelSparkline" fill="none" stroke="#0D9488" stroke-width="2.5" points="10,54 34,50 58,46 82,48 106,42 130,38 154,35 178,31 202,26 226,24 250,18 270,14"></polyline>
+            </svg>
+          </div>
+
+          <!-- Share by Role -->
+          <div class="flex flex-col gap-3">
+            <h3 class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Share by Role (%)</h3>
+            <div id="panelRoleShares" class="flex flex-col gap-2.5">
+              <div class="flex flex-col gap-1">
+                <div class="flex justify-between text-body-sm"><span>Data Analyst</span><span class="tabular-nums font-medium">86%</span></div>
+                <div class="w-full h-1.5 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-highest"><div class="h-full bg-accent-teal rounded-full" style="width:86%"></div></div>
+              </div>
+              <div class="flex flex-col gap-1">
+                <div class="flex justify-between text-body-sm"><span>Data Engineer</span><span class="tabular-nums font-medium">82%</span></div>
+                <div class="w-full h-1.5 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-highest"><div class="h-full bg-accent-teal rounded-full" style="width:82%"></div></div>
+              </div>
+              <div class="flex flex-col gap-1">
+                <div class="flex justify-between text-body-sm"><span>BI Analyst</span><span class="tabular-nums font-medium">79%</span></div>
+                <div class="w-full h-1.5 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-highest"><div class="h-full bg-accent-teal rounded-full" style="width:79%"></div></div>
+              </div>
+              <div class="flex flex-col gap-1">
+                <div class="flex justify-between text-body-sm"><span>Software Developer</span><span class="tabular-nums font-medium">44%</span></div>
+                <div class="w-full h-1.5 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-highest"><div class="h-full bg-accent-teal rounded-full" style="width:44%"></div></div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Skills That Appear Together -->
+      <section class="bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+        <header>
+          <h2 class="font-headline text-headline-sm text-light-on-surface dark:text-dark-on-surface">Skills That Appear Together (Co-Occurrence)</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Most frequent skill pairs requested in the same job posting — ideal for building complementary study bundles.</p>
+        </header>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+          <div class="p-gutter-md rounded-DEFAULT bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-1.5">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">SQL + Excel</span>
+              <span class="font-label text-label-md tabular-nums text-light-primary dark:text-dark-secondary">46.2%</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">573 postings together</p>
+          </div>
+
+          <div class="p-gutter-md rounded-DEFAULT bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-1.5">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">SQL + Python</span>
+              <span class="font-label text-label-md tabular-nums text-light-primary dark:text-dark-secondary">43.8%</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">543 postings together</p>
+          </div>
+
+          <div class="p-gutter-md rounded-DEFAULT bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-1.5">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">SQL + Power BI</span>
+              <span class="font-label text-label-md tabular-nums text-light-primary dark:text-dark-secondary">35.1%</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">435 postings together</p>
+          </div>
+
+          <div class="p-gutter-md rounded-DEFAULT bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-1.5">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Python + Git</span>
+              <span class="font-label text-label-md tabular-nums text-light-primary dark:text-dark-secondary">29.4%</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">365 postings together</p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="w-full border-t border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+      <div class="flex flex-wrap items-center gap-gutter-md">
+        <span>Data source: India Tech Jobs (Sample)</span>
+        <span>·</span>
+        <span>Period: Jan 2025 – Dec 2025</span>
+        <span>·</span>
+        <span class="tabular-nums">Postings: 1,240</span>
+      </div>
+      <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-light-tertiary-container text-light-on-tertiary-container dark:bg-dark-tertiary-container dark:text-dark-on-tertiary-container font-label text-label-sm">Sample data — indicative only</span>
+    </footer>
+  </div>
+
+  <div id="chartTooltip" class="pointer-events-none fixed z-50 hidden px-3 py-1.5 rounded-DEFAULT bg-light-on-surface text-light-surface dark:bg-dark-surface-container-highest dark:text-dark-on-surface font-label text-label-sm shadow-md"></div>
+  <div id="toast" class="fixed bottom-6 right-6 z-50 hidden px-4 py-2.5 rounded-DEFAULT bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-md shadow-md"></div>
+
+  <script>
+    const skillsData = [
+      { name: 'SQL', cat: 'Database', pct: 68.4, count: 848 },
+      { name: 'Python', cat: 'Programming', pct: 61.2, count: 759 },
+      { name: 'Excel', cat: 'Spreadsheet', pct: 54.8, count: 680 },
+      { name: 'Power BI', cat: 'BI Tool', pct: 41.5, count: 515 },
+      { name: 'Tableau', cat: 'BI Tool', pct: 34.0, count: 422 },
+      { name: 'Communication', cat: 'Soft Skills', pct: 32.5, count: 403 },
+      { name: 'Git', cat: 'Programming', pct: 30.1, count: 373 },
+      { name: 'AWS', cat: 'Cloud', pct: 27.4, count: 340 },
+      { name: 'JavaScript', cat: 'Programming', pct: 25.8, count: 320 },
+      { name: 'PostgreSQL', cat: 'Database', pct: 22.6, count: 280 },
+      { name: 'Java', cat: 'Programming', pct: 21.0, count: 260 },
+      { name: 'Problem Solving', cat: 'Soft Skills', pct: 19.5, count: 242 },
+      { name: 'Azure', cat: 'Cloud', pct: 17.8, count: 221 },
+      { name: 'Docker', cat: 'Cloud', pct: 15.2, count: 188 },
+      { name: 'Google Sheets', cat: 'Spreadsheet', pct: 13.6, count: 169 }
+    ];
+
+    let activeCat = 'All';
+    let selectedSkill = 'SQL';
+    const barsEl = document.getElementById('skillBars');
+    const tooltip = document.getElementById('chartTooltip');
+
+    function renderBars() {
+      const filtered = activeCat === 'All' ? skillsData : skillsData.filter(s => s.cat === activeCat);
+      barsEl.innerHTML = filtered.map(s => {
+        const isSelected = s.name === selectedSkill;
+        const barColor = isSelected ? 'bg-accent-teal' : 'bg-brand-blue';
+        return `
+          <button type="button" data-skill="${s.name}" class="skill-bar-row w-full flex items-center gap-3 group text-left py-1 rounded-sm hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container px-1 transition-colors duration-state-change">
+            <span class="w-28 shrink-0 font-label text-label-md text-light-on-surface dark:text-dark-on-surface truncate">${s.name}</span>
+            <div class="flex-1 h-5 rounded-sm bg-light-surface-container-low dark:bg-dark-surface-container overflow-hidden">
+              <div class="h-full ${barColor} rounded-sm transition-colors duration-state-change" style="width: ${(s.pct / 80) * 100}%"></div>
+            </div>
+            <span class="w-12 shrink-0 text-right font-label text-label-md tabular-nums text-light-on-surface dark:text-dark-on-surface">${s.pct}%</span>
+          </button>
+        `;
+      }).join('');
+
+      document.querySelectorAll('.skill-bar-row').forEach(btn => {
+        const skill = skillsData.find(x => x.name === btn.dataset.skill);
+        btn.addEventListener('click', () => {
+          selectedSkill = skill.name;
+          document.getElementById('panelSkillName').textContent = skill.name;
+          document.getElementById('panelSkillMeta').textContent = `${skill.cat} · ${skill.pct}% of postings (${skill.count})`;
+          renderBars();
+        });
+        btn.addEventListener('mouseenter', () => {
+          tooltip.textContent = `${skill.name} (${skill.cat}): ${skill.pct}% · ${skill.count} postings`;
+          tooltip.classList.remove('hidden');
+        });
+        btn.addEventListener('mousemove', e => {
+          tooltip.style.left = (e.clientX + 12) + 'px';
+          tooltip.style.top = (e.clientY - 28) + 'px';
+        });
+        btn.addEventListener('mouseleave', () => tooltip.classList.add('hidden'));
+      });
+    }
+
+    document.querySelectorAll('.cat-chip').forEach(chip => {
+      chip.addEventListener('click', () => {
+        activeCat = chip.dataset.cat;
+        document.querySelectorAll('.cat-chip').forEach(c => {
+          const active = c.dataset.cat === activeCat;
+          c.className = active
+            ? 'cat-chip px-3.5 py-1.5 rounded-full bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-md'
+            : 'cat-chip px-3.5 py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant dark:bg-dark-surface-container dark:text-dark-on-surface-variant dark:border-dark-outline-variant font-label text-label-md';
+        });
+        renderBars();
+      });
+    });
+
+    document.getElementById('themeToggle').addEventListener('click', () => document.documentElement.classList.toggle('dark'));
+    document.getElementById('exportBtn').addEventListener('click', () => {
+      const toast = document.getElementById('toast');
+      toast.textContent = 'Exporting Skill Ranking as PDF/PNG...';
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 2600);
+    });
+
+    renderBars();
+  </script>
+
+
+</body></html>
